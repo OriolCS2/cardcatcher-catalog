@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "generatedAt": "2026-12-19T03:40:25.332517Z",
+  "games": [
+    {
+      "id": "onepiece",
+      "catalog": "onepiece/catalog.be1ffba3372c.json",
+      "prices": "onepiece/prices.b1ccfc30ce8f.json",
+      "cards": 5651,
+      "sets": 63,
+      "catalogVersion": "be1ffba3372c",
+      "pricesVersion": "b1ccfc30ce8f",
+      "pricesUpdatedAt": "2026-12-19T01:44:40.000Z",
+      "catalogBytes": 1294707,
+      "pricesBytes": 398802
+    },
+    {
+      "id": "pokemon",
+      "catalog": "pokemon/catalog.2b0ddd0f86c6.json",
+      "prices": "pokemon/prices.91c47c636781.json",
+      "cards": 34800,
+      "sets": 326,
+      "catalogVersion": "2b0ddd0f86c6",
+      "pricesVersion": "91c47c636781",
+      "pricesUpdatedAt": "2026-12-19T01:44:36.000Z",
+      "catalogBytes": 7454595,
+      "pricesBytes": 1712209
+    },
+    {
+      "id": "magic",
+      "catalog": "magic/catalog.058b661ba8aa.json",
+      "prices": "magic/prices.ec86e0667b32.json",
+      "cards": 98650,
+      "sets": 629,
+      "catalogVersion": "058b661ba8aa",
+      "pricesVersion": "ec86e0667b32",
+      "pricesUpdatedAt": "2026-12-19T01:44:31.000Z",
+      "catalogBytes": 13972583,
+      "pricesBytes": 5581704
+    },
+    {
+      "id": "yugioh",
+      "catalog": "yugioh/catalog.9047f24e84b4.json",
+      "prices": "yugioh/prices.043a04344bc4.json",
+      "cards": 45001,
+      "sets": 1035,
+      "catalogVersion": "9047f24e84b4",
+      "pricesVersion": "043a04344bc4",
+      "pricesUpdatedAt": "2026-12-19T01:44:40.000Z",
+      "catalogBytes": 8915727,
+      "pricesBytes": 2302821
+    },
+    {
+      "id": "lorcana",
+      "catalog": "lorcana/catalog.4fb7cc48449b.json",
+      "prices": "lorcana/prices.aa470d7787fb.json",
+      "cards": 2694,
+      "sets": 13,
+      "catalogVersion": "4fb7cc48449b",
+      "pricesVersion": "aa470d7787fb",
+      "pricesUpdatedAt": "2026-12-19T01:44:43.000Z",
+      "catalogBytes": 682013,
+      "pricesBytes": 148390
+    },
+    {
+      "id": "dragonball",
+      "catalog": "dragonball/catalog.e2600e38796c.json",
+      "prices": "dragonball/prices.8ccf0e12911b.json",
+      "cards": 16344,
+      "sets": 153,
+      "catalogVersion": "e2600e38796c",
+      "pricesVersion": "8ccf0e12911b",
+      "pricesUpdatedAt": "2026-12-19T01:44:44.000Z",
+      "catalogBytes": 3364035,
+      "pricesBytes": 763507
+    },
+    {
+      "id": "digimon",
+      "catalog": "digimon/catalog.ad694612c42c.json",
+      "prices": "digimon/prices.7b5b4e7dc603.json",
+      "cards": 9673,
+      "sets": 106,
+      "catalogVersion": "ad694612c42c",
+      "pricesVersion": "7b5b4e7dc603",
+      "pricesUpdatedAt": "2026-12-19T01:44:44.000Z",
+      "catalogBytes": 2053310,
+      "pricesBytes": 380386
+    },
+    {
+      "id": "starwars",
+      "catalog": "starwars/catalog.eac473e32fc2.json",
+      "prices": "starwars/prices.79fa74cfbd43.json",
+      "cards": 7053,
+      "sets": 34,
+      "catalogVersion": "eac473e32fc2",
+      "pricesVersion": "79fa74cfbd43",
+      "pricesUpdatedAt": "2026-12-19T01:44:45.000Z",
+      "catalogBytes": 1367402,
+      "pricesBytes": 320950
+    },
+    {
+      "id": "fab",
+      "catalog": "fab/catalog.abb09f0d5448.json",
+      "prices": "fab/prices.e2ed069c8bbf.json",
+      "cards": 10901,
+      "sets": 111,
+      "catalogVersion": "abb09f0d5448",
+      "pricesVersion": "e2ed069c8bbf",
+      "pricesUpdatedAt": "2026-12-19T01:44:45.000Z",
+      "catalogBytes": 2014475,
+      "pricesBytes": 425033
+    },
+    {
+      "id": "riftbound",
+      "catalog": "riftbound/catalog.cf96c5fa7edc.json",
+      "prices": "riftbound/prices.18c260112b97.json",
+      "cards": 1813,
+      "sets": 11,
+      "catalogVersion": "cf96c5fa7edc",
+      "pricesVersion": "18c260112b97",
+      "pricesUpdatedAt": "2026-12-19T01:44:43.000Z",
+      "catalogBytes": 326350,
+      "pricesBytes": 107703
+    },
+    {
+      "id": "gundam",
+      "catalog": "gundam/catalog.2407ef32fb06.json",
+      "prices": "gundam/prices.d894495713f4.json",
+      "cards": 2203,
+      "sets": 27,
+      "catalogVersion": "2407ef32fb06",
+      "pricesVersion": "d894495713f4",
+      "pricesUpdatedAt": "2026-12-19T01:44:45.000Z",
+      "catalogBytes": 447745,
+      "pricesBytes": 117391
+    }
+  ]
+}
